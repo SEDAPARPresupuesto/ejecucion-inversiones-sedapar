@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ejecución de Inversiones 2026 · SEDAPAR S.A.</title>
+<meta name="description" content="Tablero de seguimiento de la ejecución del Programa de Inversiones de SEDAPAR S.A.: PIM, certificación, compromiso y devengado por proyecto y área.">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAYFBMVEXX7+6r3++h3ulfxOO72mdyyuWs4evB3HQostye2+tOveDD3njU56Hh7rzX7tlBut7H4IP+/v6x1FGR1+QVqdcXsOCY4e7b66/L44za8va25e2S1uvI6/Eqsdvo8s0ZsN49Ze/kAAAAIHRSTlMXM9OU33qty+5tsbBrN07JpwD+/v7//1CNLYlQVuom/oZUMaYAAAJDSURBVHja1ZfrkqQgDIWDd9u+TAPiXd//LUfBdgAD6mzV1u75afX5OiEJUXj/oeDfBvQJWxS0zW8AjXIrBf1VQBMIpksk1wAt2wsuAALEz0R/GsBwoQQE0DCnmlMA5tEZQOADtMeAxOdnojkC5MILYMEBoGEH2oUAFw5AKvECWnYsH6A54be7Ca4lsK+kDuhVBYS4UgewWzBp+75NfgWYW+Dn6mlaNwA6HCCs7HJnBANggGdzbizmRshujio86qKoR70vBFrGrCQYoIqoVKoheqyRgPMMARR0U6VfrvsAyMTLzgaMEaUowWxvkc9POs75YAHA8FM6mhOyHoUI5EHfZkAZm4DU9NMIWVFB8lQWzrUQFOCL2hrdyyyWgDLXAI+dn9buZThxPQQJiPaAyAl4KT9fe2EB3Ckilz/kH902QHQBEJYbgMMKeGB+/BTh5//52kyAlcAF6Aau67YCUD/dryzyKg2/qgO8RxxgBx8Plp3zCSSgQv1mGclt4nvJQsK7PgQAap+VewBaJ3bcpVgCUhRwRyuPAvAIqhP+FYA2Mn0ao+cFVD4AlD6AOkTwpRD6/JMqIz5L6yFmPkCmGgnPQZWReDN4fcY5dTaSF7BNIz4N4O+h7U6Tv6tcOXgjiLVbuXaEQKajAD57ASF8Lc8H9wkQc7Xd8VboXDnYm8lejlIP9yhMuWe9mzFghCkj+AtGVSClIJmFKIfc87Jd1UYc0RIECbNphZQ8C7vDT56xquq6SKUKNRSkCxfFHfxnn75/BfANAjIby3nAj/kAAAAASUVORK5CYII=">
+<style>
+:root{
+  --azul:#1671A2; --azul-osc:#0E4D70; --azul-noche:#0A3550; --cian:#15A9D6; --celeste:#90D6E3; --celeste-claro:#D8F0F6;
+  --verde:#8CB82E; --verde-logo:#B0D350; --gris:#6B7B8C; --gris-claro:#D5DCE2;
+  --ok:#6E9B23; --ambar:#F2B33D; --rojo:#D64541;
+  --fondo:#F2F7FA; --tarjeta:#FFFFFF; --texto:#1C2B36; --texto-2:#4A5B68; --borde:#DCE6EC;
+  --radio:14px; --sombra:0 1px 2px rgba(16,40,60,.06),0 6px 20px rgba(16,40,60,.06);
+  --fuente:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--fuente);color:var(--texto);background:var(--fondo);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--azul)}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em;color:var(--azul-noche)}
+h2{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:650}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--cian);outline-offset:2px;border-radius:6px}
+
+/* ---------- Barra superior ---------- */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--borde)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;flex-shrink:0}
+.marca img{height:46px;width:auto}
+.marca span{font-size:.78rem;line-height:1.25;color:var(--texto-2);border-left:1px solid var(--borde);padding-left:12px}
+.marca b{display:block;color:var(--azul-noche);font-size:.86rem}
+.menu{margin-left:auto;display:flex;gap:2px;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.menu a{display:block;padding:8px 11px;border-radius:8px;text-decoration:none;color:var(--texto-2);font-size:.9rem;font-weight:550;white-space:nowrap}
+.menu a:hover{background:var(--fondo);color:var(--azul)}
+.menu a.activo{background:var(--azul);color:#fff}
+.btn-menu{display:none;margin-left:auto;background:none;border:1px solid var(--borde);border-radius:8px;padding:8px 10px;font:inherit;cursor:pointer;color:var(--azul-noche)}
+
+/* ---------- Portada ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--azul-noche) 0%,var(--azul) 58%,#1B8CC0 100%);color:#fff;padding:56px 0 64px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.16}
+.hero::before{width:520px;height:520px;right:-140px;top:-180px;background:var(--celeste)}
+.hero::after{width:300px;height:300px;right:220px;bottom:-190px;background:var(--verde-logo)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;font-weight:650;color:var(--celeste)}
+.hero h1{color:#fff;font-size:clamp(2rem,4.4vw,3.2rem);font-weight:750;letter-spacing:-.02em;margin:.35em 0 .3em}
+.hero .lead{max-width:760px;font-size:1.08rem;color:#E3F3F9}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 28px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 14px;font-size:.86rem}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--verde-logo);display:inline-block;box-shadow:0 0 0 4px rgba(176,211,80,.25)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-blanco{background:#fff;color:var(--azul-noche)}
+.btn-linea{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-suave{background:#fff;color:var(--azul);border-color:var(--borde)}
+.btn svg{width:18px;height:18px}
+
+/* ---------- KPIs ---------- */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-38px;position:relative;z-index:2}
+.kpi{background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);padding:18px 20px 16px;border-top:4px solid var(--c,var(--gris))}
+.kpi .k-tit{font-size:.84rem;color:var(--texto-2);font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.kpi .k-val{font-size:1.75rem;font-weight:750;color:var(--azul-noche);margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .k-sub{font-size:.82rem;color:var(--texto-2)}
+.barra{position:relative;height:8px;background:#EDF2F5;border-radius:99px;margin-top:10px;overflow:visible}
+.barra>span{display:block;height:100%;border-radius:99px;background:var(--c);width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.barra .meta{position:absolute;top:-5px;width:2px;height:18px;background:var(--azul-noche);border-radius:2px}
+.barra .meta::after{content:attr(data-t);position:absolute;top:19px;right:0;font-size:.68rem;color:var(--texto-2);white-space:nowrap}
+.ritmo{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin-top:16px}
+.ritmo .caja{background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);padding:16px 20px;display:flex;align-items:center;gap:14px}
+.ritmo .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--celeste-claro);color:var(--azul);flex-shrink:0}
+.ritmo .ico svg{width:22px;height:22px}
+.ritmo b{font-size:1.35rem;color:var(--azul-noche);font-variant-numeric:tabular-nums}
+.ritmo small{display:block;color:var(--texto-2);font-size:.82rem;line-height:1.3}
+.nota{font-size:.8rem;color:var(--texto-2);margin-top:10px}
+
+/* ---------- Secciones ---------- */
+section.bloque{padding:64px 0 8px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:22px;flex-wrap:wrap}
+.sec-head p{max-width:720px;color:var(--texto-2);margin:0}
+.etq{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cian);margin-bottom:6px;display:block}
+.card{background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);border:1px solid var(--borde)}
+
+/* ---------- Tablero ---------- */
+.tabs{display:flex;gap:6px;background:#fff;border:1px solid var(--borde);border-radius:12px;padding:5px;width:max-content;max-width:100%;overflow-x:auto}
+.tab{border:0;background:transparent;font:inherit;font-weight:600;color:var(--texto-2);padding:9px 18px;border-radius:9px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--azul);color:#fff;box-shadow:0 2px 8px rgba(22,113,162,.3)}
+.tablero{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;margin-top:16px;align-items:start}
+.marco{overflow:hidden}
+.marco-barra{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--borde);background:#FAFCFD}
+.puntos{display:flex;gap:6px}.puntos i{width:10px;height:10px;border-radius:50%;background:var(--gris-claro)}
+.marco-barra .tit{font-weight:650;font-size:.9rem;color:var(--azul-noche);margin-right:auto}
+.ib{border:1px solid var(--borde);background:#fff;border-radius:8px;padding:6px 10px;font:inherit;font-size:.82rem;font-weight:600;color:var(--azul);cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.ib:hover{background:var(--fondo)}
+.ib svg{width:15px;height:15px}
+.lienzo{position:relative;aspect-ratio:1280/776;background:#EEF4F7}
+.lienzo iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+.vacio{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:repeating-linear-gradient(45deg,#F4F8FA,#F4F8FA 12px,#EEF4F7 12px,#EEF4F7 24px)}
+.vacio .cv{max-width:520px;background:#fff;border:1px dashed var(--celeste);border-radius:var(--radio);padding:26px}
+.vacio ol{text-align:left;font-size:.9rem;color:var(--texto-2);padding-left:20px;margin:12px 0 0}
+.vacio code{background:var(--fondo);padding:1px 6px;border-radius:5px;font-size:.85em}
+.guia{padding:20px}
+.guia h3{margin-bottom:4px}
+.guia .desc{color:var(--texto-2);font-size:.92rem}
+.guia h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;color:var(--gris);margin:18px 0 8px}
+.guia ul{margin:0;padding-left:18px;font-size:.9rem}
+.guia li{margin-bottom:6px}
+.tip{margin-top:16px;background:var(--celeste-claro);border-radius:10px;padding:12px 14px;font-size:.86rem;color:var(--azul-noche);display:flex;gap:10px}
+.tip svg{width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--azul)}
+.marco:fullscreen{background:#fff}
+.marco:fullscreen .lienzo{aspect-ratio:auto;height:calc(100vh - 52px)}
+
+/* ---------- Indicadores ---------- */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ind{padding:20px}
+.ind .f{font-family:Consolas,"Cascadia Mono",monospace;font-size:.86rem;background:var(--fondo);border-radius:8px;padding:8px 10px;margin:10px 0;color:var(--azul-noche)}
+.ind p{font-size:.9rem;color:var(--texto-2);margin:0}
+.semaforo{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.semaforo div{border-radius:10px;padding:10px;font-size:.82rem;color:#fff;font-weight:600}
+.semaforo small{display:block;font-weight:400;opacity:.92}
+.sim{padding:22px;display:grid;grid-template-columns:1fr 1.1fr;gap:24px;margin-top:16px;align-items:center}
+.sim label{display:block;font-size:.82rem;font-weight:600;color:var(--texto-2);margin-bottom:4px}
+.sim input{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--borde);border-radius:9px;font-variant-numeric:tabular-nums}
+.sim input:focus{border-color:var(--cian);outline:none;box-shadow:0 0 0 3px rgba(21,169,214,.18)}
+.sim .campos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.res{display:grid;gap:10px}
+.res .fila{display:grid;grid-template-columns:140px 1fr 64px;align-items:center;gap:10px;font-size:.88rem}
+.res .fila .barra{margin-top:0}
+.res .estado{margin-top:6px;border-radius:10px;padding:12px 14px;font-weight:600;font-size:.92rem}
+
+/* ---------- Ciclo del gasto ---------- */
+.ciclo{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-bottom:18px}
+.paso{position:relative;border:0;background:none;font:inherit;cursor:pointer;padding:0 6px;text-align:center;color:var(--texto)}
+.paso .n{width:58px;height:58px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-weight:750;font-size:1.05rem;color:#fff;background:var(--c);box-shadow:0 0 0 6px #fff,0 0 0 7px var(--borde);position:relative;z-index:1;transition:transform .2s}
+.paso:not(:last-child)::after{content:"";position:absolute;top:29px;left:calc(50% + 34px);right:calc(-50% + 34px);height:3px;background:linear-gradient(90deg,var(--borde),var(--borde))}
+.paso b{display:block;font-size:.98rem}
+.paso small{color:var(--texto-2);font-size:.8rem}
+.paso[aria-selected="true"] .n{transform:scale(1.12);box-shadow:0 0 0 6px #fff,0 0 0 9px var(--c)}
+.detalle{display:grid;grid-template-columns:1.3fr 1fr;gap:0;overflow:hidden}
+.detalle .izq{padding:24px 26px}
+.detalle .der{padding:24px 26px;background:#FAFCFD;border-left:1px solid var(--borde)}
+.detalle .ley{display:inline-block;font-size:.78rem;font-weight:700;color:var(--azul);background:var(--celeste-claro);border-radius:6px;padding:3px 8px;margin-bottom:10px}
+.detalle blockquote{margin:12px 0 0;padding:10px 14px;border-left:3px solid var(--cian);background:var(--fondo);border-radius:0 8px 8px 0;font-size:.9rem;color:var(--texto-2)}
+.detalle h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;color:var(--gris);margin:0 0 8px}
+.detalle ul{padding-left:18px;margin:0;font-size:.9rem}
+.embudo{padding:22px 24px;margin-top:16px}
+.emb-fila{display:grid;grid-template-columns:150px 1fr 150px;gap:14px;align-items:center;margin:8px 0}
+.emb-fila .lbl{font-weight:600;font-size:.9rem}
+.emb-fila .bar{height:30px;background:var(--c);border-radius:6px;width:0;transition:width 1.1s cubic-bezier(.2,.7,.2,1);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-size:.78rem;font-weight:700;min-width:44px}
+.emb-fila .val{font-variant-numeric:tabular-nums;font-size:.88rem;text-align:right}
+.emb-gap{margin:-2px 0 -2px 164px;font-size:.78rem;color:var(--texto-2);display:flex;align-items:center;gap:6px}
+.emb-gap::before{content:"";width:10px;height:10px;border-left:2px solid var(--gris-claro);border-bottom:2px solid var(--gris-claro);border-radius:0 0 0 4px}
+
+/* ---------- Áreas ---------- */
+.areas{padding:22px 24px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.seg{display:inline-flex;border:1px solid var(--borde);border-radius:9px;overflow:hidden}
+.seg button{border:0;background:#fff;font:inherit;font-size:.84rem;font-weight:600;color:var(--texto-2);padding:7px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--azul);color:#fff}
+.leyenda{display:flex;flex-wrap:wrap;gap:14px;font-size:.8rem;color:var(--texto-2);margin-left:auto}
+.leyenda span{display:inline-flex;align-items:center;gap:6px}
+.leyenda i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.a-fila{display:grid;grid-template-columns:220px 1fr 76px;gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid #F0F4F6;cursor:default}
+.a-fila:last-child{border-bottom:0}
+.a-nom{font-size:.88rem;font-weight:600;line-height:1.25}
+.a-nom small{display:block;font-weight:400;color:var(--texto-2);font-size:.76rem}
+.a-bar{position:relative;height:22px;background:#F3F6F8;border-radius:5px;overflow:visible}
+.a-bar .seg-b{position:absolute;top:0;height:100%;transition:left .6s,width .6s}
+.a-bar .seg-b:first-child{border-radius:5px 0 0 5px}
+.a-bar .esp{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--azul-noche);opacity:.75}
+.a-pct{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;font-size:.92rem;white-space:nowrap}
+.pill{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.tooltip{position:fixed;z-index:100;pointer-events:none;background:var(--azul-noche);color:#fff;border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;transition:opacity .12s;max-width:280px}
+.tooltip b{color:var(--celeste)}
+
+/* ---------- Invierte.pe ---------- */
+.fases{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fase{padding:18px;position:relative;border-top:4px solid var(--c)}
+.fase .num{font-size:.75rem;font-weight:700;color:var(--c);letter-spacing:.06em}
+.fase h3{font-size:1rem;margin:4px 0 8px}
+.fase p{font-size:.86rem;color:var(--texto-2);margin:0}
+.fase .sed{margin-top:10px;font-size:.8rem;background:var(--fondo);border-radius:8px;padding:8px 10px;color:var(--azul-noche)}
+.id-item{padding:22px;margin-top:16px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}
+.codigo{display:flex;flex-wrap:wrap;gap:6px;font-family:Consolas,"Cascadia Mono",monospace;font-size:1.5rem;font-weight:700}
+.codigo span{padding:8px 12px;border-radius:10px;cursor:pointer;transition:transform .15s;border:2px solid transparent}
+.codigo span:hover,.codigo span.on{transform:translateY(-2px);border-color:var(--azul-noche)}
+.codigo .c1{background:var(--celeste-claro);color:var(--azul-noche)}
+.codigo .c2{background:#E9F3D6;color:#4E6B14}
+.codigo .c3{background:#FFF2D6;color:#7A5410}
+.codigo .sep{background:none;color:var(--gris);padding:8px 0;cursor:default}
+.codigo .sep:hover{transform:none;border-color:transparent}
+.exp-cod{font-size:.92rem;color:var(--texto-2);min-height:72px}
+.tipos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.tipos div{border:1px solid var(--borde);border-radius:10px;padding:10px 12px;font-size:.84rem}
+.tipos b{color:var(--azul-noche);font-family:Consolas,monospace;margin-right:6px}
+
+/* ---------- Alertas ---------- */
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.f-chip{border:1px solid var(--borde);background:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:.84rem;font-weight:600;color:var(--texto-2);cursor:pointer}
+.f-chip[aria-pressed="true"]{background:var(--azul-noche);color:#fff;border-color:var(--azul-noche)}
+.buscar{margin-left:auto;position:relative}
+.buscar input{font:inherit;font-size:.88rem;padding:8px 12px 8px 34px;border:1px solid var(--borde);border-radius:999px;width:260px}
+.buscar svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--gris)}
+.tabla{width:100%;border-collapse:separate;border-spacing:0;font-size:.88rem}
+.tabla th{text-align:left;background:var(--azul);color:#fff;font-weight:600;padding:10px 12px;font-size:.82rem;position:sticky;top:0}
+.tabla th:first-child{border-radius:10px 0 0 0}.tabla th:last-child{border-radius:0 10px 0 0}
+.tabla td{padding:10px 12px;border-bottom:1px solid #EDF2F5;vertical-align:top}
+.tabla tr:hover td{background:#FAFCFD}
+.nivel{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.76rem;font-weight:700;white-space:nowrap}
+.nivel.c{background:#F9D5D3;color:#9E2A21}.nivel.r{background:#FCEBC6;color:#7A5410}.nivel.i{background:var(--celeste-claro);color:var(--azul-noche)}
+.tabla-wrap{overflow:auto;max-height:560px;border-radius:12px}
+
+/* ---------- Metodología ---------- */
+.flujo{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:stretch;gap:10px;padding:22px}
+.nodo{border:1px solid var(--borde);border-radius:12px;padding:14px;background:#FAFCFD}
+.nodo h4{font-size:.92rem;margin-bottom:6px;color:var(--azul-noche)}
+.nodo ul{margin:0;padding-left:16px;font-size:.8rem;color:var(--texto-2)}
+.nodo.n1{border-top:4px solid var(--gris)}.nodo.n2{border-top:4px solid var(--cian)}.nodo.n3{border-top:4px solid var(--azul)}.nodo.n4{border-top:4px solid var(--verde)}
+.flecha{display:grid;place-items:center;color:var(--gris)}
+.flecha svg{width:22px;height:22px}
+.reglas{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.regla{padding:16px 18px;display:flex;gap:14px}
+.regla .ri{width:38px;height:38px;border-radius:10px;background:var(--celeste-claro);color:var(--azul);display:grid;place-items:center;flex-shrink:0}
+.regla .ri svg{width:20px;height:20px}
+.regla h4{font-size:.95rem;margin:0 0 4px}
+.regla p{font-size:.86rem;color:var(--texto-2);margin:0}
+.linea{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:16px;padding:22px}
+.hito{position:relative;padding:0 14px 0 0}
+.hito .d{font-size:.75rem;font-weight:700;color:var(--cian);text-transform:uppercase;letter-spacing:.06em}
+.hito .pt{width:14px;height:14px;border-radius:50%;background:var(--azul);margin:8px 0 10px;position:relative;z-index:1;box-shadow:0 0 0 4px var(--celeste-claro)}
+.hito::before{content:"";position:absolute;left:0;right:0;top:33px;height:2px;background:var(--borde)}
+.hito:last-child::before{right:auto;width:8px}
+.hito h4{font-size:.92rem;margin:0 0 4px}
+.hito p{font-size:.82rem;color:var(--texto-2);margin:0}
+
+/* ---------- Glosario y FAQ ---------- */
+.glosario{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{padding:14px 16px}
+.term dt{font-weight:700;color:var(--azul-noche);font-size:.95rem}
+.term dd{margin:4px 0 0;font-size:.86rem;color:var(--texto-2)}
+.term mark{background:#FFF0B8;color:inherit;border-radius:3px}
+.sin-res{display:none;color:var(--texto-2);padding:16px 0}
+.faq details{border-bottom:1px solid var(--borde)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 4px;font-weight:650;display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--azul-noche)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;font-weight:400;color:var(--azul);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 4px 16px;margin:0;color:var(--texto-2);font-size:.93rem}
+.faq{padding:6px 22px}
+
+/* ---------- Pie ---------- */
+footer{margin-top:72px;background:var(--azul-noche);color:#C9DCE6;padding:40px 0 28px;font-size:.88rem}
+footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:.9rem;margin-bottom:10px}
+footer a{color:var(--celeste)}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:6px}
+footer .logo-pie{background:#fff;border-radius:12px;padding:10px 14px;display:inline-block;margin-bottom:12px}
+footer .logo-pie img{height:54px}
+footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;font-size:.78rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- Animación de entrada ---------- */
+.rev{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.rev.vis{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  .menu{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 24px 16px;border-bottom:1px solid var(--borde)}
+  .menu.abierto{display:flex}
+  .btn-menu{display:block}
+  .tablero{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .fases{grid-template-columns:repeat(2,1fr)}
+  .flujo{grid-template-columns:1fr}
+  .flecha{transform:rotate(90deg)}
+}
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  .marca span{display:none}
+  .grid3,.glosario,.reglas,.ritmo,.sim,.detalle,.id-item{grid-template-columns:1fr}
+  .detalle .der{border-left:0;border-top:1px solid var(--borde)}
+  .ciclo{grid-template-columns:repeat(4,minmax(88px,1fr));overflow-x:auto;padding-bottom:8px}
+  .a-fila{grid-template-columns:1fr 84px}
+  .a-fila .a-bar{grid-column:1 / -1;order:3}
+  .emb-fila{grid-template-columns:110px 1fr}
+  .emb-fila .val{grid-column:2;text-align:left}
+  .emb-gap{margin-left:0}
+  .linea{grid-template-columns:1fr 1fr;row-gap:20px}
+  .buscar{margin-left:0;width:100%}.buscar input{width:100%}
+  footer .cols{grid-template-columns:1fr}
+  .kpi .k-val{font-size:1.45rem}
+}
+@media (max-width:520px){
+  .kpis{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .rev{opacity:1;transform:none}
+}
+@media print{
+  .top,.ctas,.tabs,.marco-barra,.lienzo{display:none}
+  .hero{background:#fff;color:#000}.hero h1,.hero .lead{color:#000}
+}
+</style>
+</head>
+<body>
+
+<!--
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  CONFIGURACIÓN — lo único que tienes que editar cada mes está en el bloque  ║
+║  <script> que sigue (const CONFIG). No hace falta tocar nada más.           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+-->
+<script>
+const CONFIG = {
+
+  // ▼▼▼ 1. PEGA AQUÍ EL LINK DEL TABLERO DE POWER BI (entre las comillas) ▼▼▼
+  //   · "Publicar en la web":  https://app.powerbi.com/view?r=xxxxxxxx
+  //   · "Insertar en sitio web o portal" (con inicio de sesión):
+  //                            https://app.powerbi.com/reportEmbed?reportId=xxxx&autoAuth=true&ctid=xxxx
+  //   Pega solo el link (lo que está dentro de src="..."), no todo el <iframe>.
+  powerBiUrl: "https://app.powerbi.com/view?r=eyJrIjoiNTJlZTBiMDAtNTdmZS00MzNkLWExYTAtYzA1ODNkZWFjOTY5IiwidCI6IjE3ZTIyMzcyLTFmMjMtNDlhMS1hNmE5LTE4OTdlNGM0NDVhMSJ9",
+  // ▲▲▲ ────────────────────────────────────────────────────────────────── ▲▲▲
+
+  // 2. Nombre interno de cada página del informe (opcional).
+  //    Ábrelo en app.powerbi.com, entra a la página y copia lo que va al final del link
+  //    (por ejemplo ReportSection3f1a... o 8a7b6c...). Si lo dejas vacío, la pestaña solo
+  //    cambia la guía de la derecha y se navega con los botones del propio tablero.
+  pages: [
+    { id: "resumen", label: "Resumen", pageName: "" },
+    { id: "ficha",   label: "Ficha",   pageName: "" },
+    { id: "areas",   label: "Áreas",   pageName: "" },
+    { id: "alertas", label: "Alertas", pageName: "" }
+  ],
+
+  // 3. Fecha de corte y de publicación (AAAA-MM-DD)
+  corte: "2026-11-30",
+  actualizado: "2026-12-14",
+
+  // 4. Totales del corte (cópialos de la fila Total de la página Áreas del tablero)
+  totales: {
+    pim:          120415144.00,
+    certificado:   95835316.81,
+    comprometido:  63861906.53,
+    devengado:     60574482.07
+  },
+
+  // 5. Avance por área (página Áreas del tablero). Deja [] para ocultar el gráfico.
+  //    [ área, PIM, Certificado, Comprometido, Devengado ]
+  areas: [
+    ["Dpto. Supervisión y Obras",   85049709.19, 70132586.52, 47591467.38, 46498826.91],
+    ["Dpto. Mantenimiento",         13165363.00, 12715390.26, 12052821.56, 12034262.55],
+    ["Dpto. Estudios",               6623727.00,  2775633.77,   358965.41,   261674.16],
+    ["Dpto. Control Calidad",        5727988.00,  3746118.04,  1807440.65,   599376.24],
+    ["Dpto. Logística",              4938539.00,  4827515.76,   288137.28,        0.00],
+    ["Dpto. Control Operacional",    2991155.81,   632611.96,  1020778.43,   876825.48],
+    ["Dpto. Unidad Formuladora",     1115709.00,   600591.58,   396834.86,   209265.97],
+    ["Dpto. Zonal Centro",            283403.00,   201658.47,   201658.47,    65743.22],
+    ["Ofic. Catastro Empresarial",    200000.00,    36693.50,    25685.45,    13209.66],
+    ["Dpto. Zonal Sur",               126159.00,    60400.94,    60400.09,    15297.88],
+    ["Dpto. Zonal Norte",             122044.00,    38010.00,        0.00,        0.00],
+    ["Gerencia Operaciones",           71347.00,    68106.00,    57716.95,        0.00]
+  ],
+
+  // 6. Contacto que aparece al pie
+  contacto: "Departamento de Planes y Presupuestos · Gerencia de Planeamiento y Desarrollo Empresarial"
+};
+</script>
+
+<a class="sr" href="#tablero">Ir al tablero</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Inicio">
+      <img src="data:image/png;base64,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" alt="SEDAPAR S.A.">
+      <span><b>Ejecución de Inversiones</b>Planes y Presupuestos</span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="menu">Menú ☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="#tablero">Tablero</a></li>
+      <li><a href="#indicadores">Indicadores</a></li>
+      <li><a href="#ciclo">Ciclo del gasto</a></li>
+      <li><a href="#areas">Áreas</a></li>
+      <li><a href="#inversiones">Invierte.pe</a></li>
+      <li><a href="#alertas">Alertas</a></li>
+      <li><a href="#metodologia">Metodología</a></li>
+      <li><a href="#glosario">Glosario</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- ======================= PORTADA ======================= -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <span class="eyebrow">SEDAPAR S.A. · Gerencia de Planeamiento y Desarrollo Empresarial</span>
+    <h1>Ejecución de Inversiones <span data-anio>2026</span></h1>
+    <p class="lead">Seguimiento mensual del Programa de Inversiones: cuánto del presupuesto está certificado, comprometido y devengado, en qué proyectos y en qué áreas. Las cifras salen de los reportes del ERP y del Control de Inversiones, con corte al último día de cada mes.</p>
+    <div class="chips">
+      <span class="chip"><i></i>Corte al <b data-corte>30/11/2026</b></span>
+      <span class="chip">Publicado el <b data-actualizado>14/12/2026</b></span>
+      <span class="chip">Montos en soles, sin IGV</span>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-blanco" href="#tablero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Abrir el tablero</a>
+      <a class="btn btn-linea" href="#indicadores">Cómo leer los indicadores</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="kpis" id="kpis" aria-label="Resumen del corte"></div>
+  <div class="ritmo">
+    <div class="caja"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b data-esperado>91.5 %</b><small>Avance esperado a la fecha: parte del año transcurrida al corte</small></div></div>
+    <div class="caja"><div class="ico" data-brecha-ico><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6 4 4 6-8"/></svg></div><div><b data-brecha>—</b><small>Brecha: % devengado menos avance esperado</small></div></div>
+    <div class="caja"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8h11a3 3 0 010 6H8a3 3 0 000 6h11"/></svg></div><div><b data-saldo>—</b><small>Saldo del PIM por devengar al corte</small></div></div>
+  </div>
+  <p class="nota">Resumen del corte publicado. El detalle actualizado, con filtros por proyecto, área y mes, está en el tablero.</p>
+</div>
+
+<!-- ======================= TABLERO ======================= -->
+<section class="bloque" id="tablero">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="etq">Tablero interactivo</span><h2>Explora la ejecución por página</h2>
+      <p>El tablero tiene cuatro páginas. Dentro de cada una puedes filtrar por año, mes, área, tipo, fondo, CUI o ficha. A la derecha tienes una guía de lo que muestra cada página.</p></div>
+      <div class="tabs" role="tablist" aria-label="Páginas del tablero" id="tabs"></div>
+    </div>
+    <div class="tablero">
+      <div class="card marco" id="marco">
+        <div class="marco-barra">
+          <div class="puntos" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="tit" id="marco-tit">Resumen</span>
+          <button class="ib" id="btn-full" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Pantalla completa</button>
+          <a class="ib" id="btn-nueva" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1h5"/></svg>Abrir aparte</a>
+        </div>
+        <div class="lienzo" id="lienzo">
+          <div class="vacio" id="vacio">
+            <div class="cv">
+              <h3>El tablero aparecerá aquí</h3>
+              <p style="color:var(--texto-2);font-size:.92rem;margin:0">Todavía no se pegó el link de Power BI en la configuración de la página.</p>
+              <ol>
+                <li>Publica el informe en <b>app.powerbi.com</b>.</li>
+                <li>Archivo &gt; <b>Insertar informe</b> &gt; <b>Publicar en la web</b> o <b>Sitio web o portal</b>.</li>
+                <li>Copia el link (el valor de <code>src</code>).</li>
+                <li>Pégalo en <code>powerBiUrl</code>, al inicio del código de esta página.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="card guia" id="guia" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= INDICADORES ======================= -->
+<section class="bloque" id="indicadores">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Cómo se mide</span><h2>Los indicadores del tablero</h2>
+    <p>Todos los porcentajes se calculan sobre el PIM, que es el presupuesto vigente de cada inversión. El devengado es el indicador principal, porque registra lo que ya se recibió.</p></div></div>
+    <div class="grid3">
+      <div class="card ind"><h3>% Certificado</h3><div class="f">Certificado ÷ PIM</div><p>Parte del presupuesto que ya tiene garantizado el crédito para contratar. Un certificado reserva el monto antes de emitir la orden.</p></div>
+      <div class="card ind"><h3>% Comprometido</h3><div class="f">Comprometido ÷ PIM</div><p>Parte del presupuesto con una orden de servicio (OS) o de compra (OC) aprobada. Muestra lo contratado en el año.</p></div>
+      <div class="card ind"><h3>% Devengado</h3><div class="f">Devengado ÷ PIM</div><p>Parte del presupuesto ya ejecutada: bienes recibidos o servicios con conformidad y comprobante. Es la medida de ejecución.</p></div>
+      <div class="card ind"><h3>Avance esperado</h3><div class="f">Días transcurridos al corte ÷ 365</div><p>Ritmo de referencia si la ejecución se repartiera parejo en el año. Al 30 de noviembre: 334 ÷ 365 = 91.5 %.</p></div>
+      <div class="card ind"><h3>Brecha de devengado</h3><div class="f">% Devengado − Avance esperado</div><p>En puntos porcentuales. Un valor negativo indica cuánto falta para ir al ritmo del año.</p></div>
+      <div class="card ind"><h3>Semáforo de avance</h3><div class="f">% Devengado frente al avance esperado</div>
+        <div class="semaforo">
+          <div style="background:var(--ok)">Verde<small>≥ 90 % del esperado</small></div>
+          <div style="background:var(--ambar);color:#4A3208">Ámbar<small>60 % a 90 %</small></div>
+          <div style="background:var(--rojo)">Rojo<small>&lt; 60 % del esperado</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card sim" id="sim">
+      <div>
+        <span class="etq">Pruébalo</span>
+        <h3>Calcula el avance de un proyecto</h3>
+        <p style="color:var(--texto-2);font-size:.9rem">Escribe los montos de una ficha (los ves en la página Ficha del tablero) y mira cómo se leen los indicadores.</p>
+        <div class="campos">
+          <div><label for="s-pim">PIM (S/)</label><input id="s-pim" inputmode="decimal" value="4,500,000"></div>
+          <div><label for="s-cert">Certificado (S/)</label><input id="s-cert" inputmode="decimal" value="4,495,778"></div>
+          <div><label for="s-comp">Comprometido (S/)</label><input id="s-comp" inputmode="decimal" value="2,750,400"></div>
+          <div><label for="s-dev">Devengado (S/)</label><input id="s-dev" inputmode="decimal" value="2,682,604"></div>
+        </div>
+      </div>
+      <div class="res" id="s-res"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CICLO DEL GASTO ======================= -->
+<section class="bloque" id="ciclo">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Marco normativo</span><h2>El ciclo del gasto, paso a paso</h2>
+    <p>Cada sol del presupuesto de inversiones pasa por cuatro etapas, hasta el devengado. Haz clic en cada una para ver qué es, qué norma la regula y cómo se registra en SEDAPAR.</p></div></div>
+    <div class="ciclo" role="tablist" id="ciclo-pasos"></div>
+    <div class="card detalle" id="ciclo-det"></div>
+
+    <div class="card embudo">
+      <h3>Dónde está hoy el presupuesto</h3>
+      <p style="color:var(--texto-2);font-size:.9rem;margin-bottom:14px">Cada barra es una etapa del ciclo y su ancho es proporcional al PIM. Entre una barra y la siguiente está el saldo que aún no pasó a la siguiente etapa.</p>
+      <div id="embudo"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ÁREAS ======================= -->
+<section class="bloque" id="areas">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Áreas usuarias</span><h2>Avance por área al corte</h2>
+    <p>Cada barra muestra el PIM del área dividido en sus etapas. La línea vertical marca el avance esperado. Pasa el cursor sobre una barra para ver los montos.</p></div></div>
+    <div class="card areas">
+      <div class="ctrl">
+        <div class="seg" role="group" aria-label="Escala">
+          <button type="button" aria-pressed="true" data-escala="pct">% del PIM</button>
+          <button type="button" aria-pressed="false" data-escala="abs">Montos (S/)</button>
+        </div>
+        <div class="seg" role="group" aria-label="Orden">
+          <button type="button" aria-pressed="true" data-orden="pim">Mayor PIM</button>
+          <button type="button" aria-pressed="false" data-orden="avance">Menor avance</button>
+        </div>
+        <div class="leyenda">
+          <span><i style="background:var(--verde)"></i>Devengado</span>
+          <span><i style="background:var(--cian)"></i>Comprometido por devengar</span>
+          <span><i style="background:var(--celeste)"></i>Certificado sin comprometer</span>
+          <span><i style="background:var(--gris-claro)"></i>Por certificar</span>
+        </div>
+      </div>
+      <div id="areas-graf"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= INVIERTE.PE ======================= -->
+<section class="bloque" id="inversiones">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Sistema Nacional de Programación Multianual y Gestión de Inversiones</span><h2>Las inversiones en el ciclo de Invierte.pe</h2>
+    <p>Toda inversión con recursos públicos sigue el ciclo de Invierte.pe y se identifica con un Código Único de Inversiones (CUI) en el Banco de Inversiones del MEF. El tablero se concentra en la fase de Ejecución.</p></div></div>
+    <div class="fases">
+      <div class="card fase" style="--c:var(--gris)"><span class="num">FASE 1</span><h3>Programación Multianual de Inversiones</h3><p>Une el planeamiento con el presupuesto: se elige la cartera de inversiones que cierra las brechas prioritarias.</p><div class="sed">En SEDAPAR: cartera del Plan Maestro Optimizado (columna Ficha PMO) y programación multianual.</div></div>
+      <div class="card fase" style="--c:var(--celeste)"><span class="num">FASE 2</span><h3>Formulación y Evaluación</h3><p>Se formulan los proyectos y se evalúa su pertinencia, calidad, rentabilidad social y sostenibilidad.</p><div class="sed">En el tablero: ítems de pre inversión (tipo PI), como estudios y fichas técnicas.</div></div>
+      <div class="card fase" style="--c:var(--azul)"><span class="num">FASE 3</span><h3>Ejecución</h3><p>Se elabora el expediente técnico o documento equivalente y se ejecuta la inversión, con seguimiento físico y financiero.</p><div class="sed">Es lo que mide este tablero: certificación, compromiso y devengado de obras y bienes.</div></div>
+      <div class="card fase" style="--c:var(--verde)"><span class="num">FASE 4</span><h3>Funcionamiento</h3><p>Se operan y mantienen los activos para brindar el servicio. Puede haber evaluación ex post.</p><div class="sed">Operación y mantenimiento de redes, plantas y reservorios.</div></div>
+    </div>
+
+    <div class="card id-item">
+      <div>
+        <span class="etq">Cómo leer un ID_ITEM</span>
+        <h3>Cada línea del presupuesto tiene un código</h3>
+        <div class="codigo" id="codigo">
+          <span class="c1" data-k="cui" tabindex="0">2382190</span><span class="sep">_</span><span class="c2" data-k="tipo" tabindex="0">OB</span><span class="sep">_</span><span class="c3" data-k="corr" tabindex="0">01</span>
+        </div>
+        <p class="exp-cod" id="exp-cod">Pasa el cursor o haz clic sobre cada parte del código.</p>
+      </div>
+      <div>
+        <h4 style="font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;color:var(--gris);margin-bottom:4px">Tipos de ítem</h4>
+        <div class="tipos">
+          <div><b>OB</b>Inversiones en obras</div>
+          <div><b>BC</b>Bienes de capital: equipos, medidores, maquinaria</div>
+          <div><b>PI</b>Pre inversión: estudios y expedientes</div>
+          <div><b>DO</b>Transferencias (DyT)</div>
+        </div>
+        <p style="font-size:.84rem;color:var(--texto-2);margin-top:12px">Además de los proyectos de inversión (PI), Invierte.pe reconoce las IOARR: inversiones de optimización, ampliación marginal, reposición y rehabilitación, que no requieren estudio de pre inversión.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ALERTAS ======================= -->
+<section class="bloque" id="alertas">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Control de calidad</span><h2>Qué significa cada alerta</h2>
+    <p>La página Alertas del tablero revisa cada ítem y cada orden. <b>Crítica</b> pide una acción; <b>Revisar</b> es informativa y señala algo distinto que conviene conocer. En el tablero, al hacer clic en un ítem se ven abajo todas las órdenes que lo componen.</p></div></div>
+    <div class="card" style="padding:20px">
+      <div class="filtros">
+        <button class="f-chip" type="button" aria-pressed="true" data-niv="todas">Todas</button>
+        <button class="f-chip" type="button" aria-pressed="false" data-niv="c">Crítica</button>
+        <button class="f-chip" type="button" aria-pressed="false" data-niv="r">Revisar</button>
+        <button class="f-chip" type="button" aria-pressed="false" data-niv="i">De ítem</button>
+        <label class="buscar"><span class="sr">Buscar alerta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="al-buscar" type="search" placeholder="Buscar alerta…"></label>
+      </div>
+      <div class="tabla-wrap">
+        <table class="tabla"><thead><tr><th style="width:28%">Alerta</th><th style="width:11%">Nivel</th><th>Qué significa</th><th style="width:30%">Qué hacer</th></tr></thead><tbody id="al-body"></tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= METODOLOGÍA ======================= -->
+<section class="bloque" id="metodologia">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">De dónde salen los datos</span><h2>Metodología y actualización</h2>
+    <p>El tablero no se llena a mano: lee cada mes los reportes del ERP y los une con el Control de Inversiones. Así cada monto se puede rastrear hasta su orden y su comprobante.</p></div></div>
+    <div class="card flujo">
+      <div class="nodo n1"><h4>1. Reportes del ERP</h4><ul><li>Órdenes de servicio y de compra (líneas)</li><li>Comprometido y pagado</li><li>Devengado (comprobantes)</li><li>Devengado de bienes</li><li>Órdenes de 2023 a 2025 (una vez)</li></ul></div>
+      <div class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="nodo n2"><h4>2. Vínculo con el PIA</h4><ul><li>Proyecto ERP → ID_ITEM</li><li>Excepciones por orden</li><li>Ajustes manuales (viáticos, OC antiguas)</li></ul></div>
+      <div class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="nodo n3"><h4>3. Power Query</h4><ul><li>Limpia y une los reportes</li><li>Calcula compromiso y devengado sin IGV</li><li>Marca las alertas</li></ul></div>
+      <div class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="nodo n4"><h4>4. Resultados</h4><ul><li>Tablero Power BI (esta página)</li><li>Control_Inversiones_2026 (Excel), con las mismas cifras</li></ul></div>
+    </div>
+
+    <div class="reglas">
+      <div class="card regla"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 7h10M9 12h10M9 17h10M5 7h.01M5 12h.01M5 17h.01"/></svg></div><div><h4>Montos sin IGV</h4><p>Compromiso y devengado se registran sin IGV. Para el devengado de las OS se toma el monto imponible del comprobante.</p></div></div>
+      <div class="card regla"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><div><h4>Estados que cuentan</h4><p>OS: Aprobado y Cerrado. OC: Aprobado, Completado y Cerrado. Las anuladas y en preparación no suman.</p></div></div>
+      <div class="card regla"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></div><div><h4>Fechas</h4><p>El compromiso va en el mes de la orden. El devengado de una OS, en el mes de cada comprobante; el de una OC, cuando la orden figura completada.</p></div></div>
+      <div class="card regla"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 109-9M3 4v5h5"/></svg></div><div><h4>Órdenes de años anteriores</h4><p>Las OS de 2023 a 2025 que siguen abiertas entran con su saldo al 1 de enero, y su devengado del año en el mes del comprobante.</p></div></div>
+      <div class="card regla"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></div><div><h4>Ajustes manuales</h4><p>Viáticos, OC de años anteriores y registros sin orden se cargan en una hoja de ajustes. Si el ERP ya trae esa orden, el ajuste se ignora solo, para no contarla dos veces. En el tablero aparecen como órdenes <b>MAN-…</b>, junto a las del ERP.</p></div></div>
+      <div class="card regla"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.5.5l3-3a5 5 0 00-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 00-7.5-.5l-3 3a5 5 0 007 7l1.7-1.7"/></svg></div><div><h4>Vínculo con el PIA</h4><p>Cada orden se asigna a su ID_ITEM por el proyecto del ERP. Lo que no tiene vínculo aparece como SIN VÍNCULO hasta que se asigna.</p></div></div>
+    </div>
+
+    <div class="card linea">
+      <div class="hito"><span class="d">Días 1 a 3 hábiles</span><div class="pt"></div><h4>Exportación</h4><p>Se exportan los reportes del ERP con la fecha de corte del mes cerrado.</p></div>
+      <div class="hito"><span class="d">Día 3 a 4</span><div class="pt"></div><h4>Control de Inversiones</h4><p>Se actualiza el Excel: fecha de corte, actualización de consultas y revisión de ajustes.</p></div>
+      <div class="hito"><span class="d">Día 4 a 5</span><div class="pt"></div><h4>Tablero</h4><p>Se actualiza Power BI con la misma fecha de corte y se publica.</p></div>
+      <div class="hito"><span class="d">Día 5 en adelante</span><div class="pt"></div><h4>Revisión</h4><p>Se revisan las alertas críticas con las áreas usuarias.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= GLOSARIO ======================= -->
+<section class="bloque" id="glosario">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Términos</span><h2>Glosario</h2><p>Los términos que aparecen en el tablero, en lenguaje simple.</p></div>
+      <label class="buscar"><span class="sr">Buscar término</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="g-buscar" type="search" placeholder="Buscar término…"></label>
+    </div>
+    <dl class="glosario" id="glosario-lista"></dl>
+    <p class="sin-res" id="g-vacio">No hay términos que coincidan con la búsqueda.</p>
+  </div>
+</section>
+
+<!-- ======================= PREGUNTAS ======================= -->
+<section class="bloque" id="preguntas">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="etq">Dudas comunes</span><h2>Preguntas frecuentes</h2></div></div>
+    <div class="card faq">
+      <details><summary>¿Cada cuánto se actualiza la información?</summary><p>Una vez al mes, con corte al último día del mes cerrado. La fecha de corte aparece en el título del tablero y al inicio de esta página. La actualización se publica en los primeros días hábiles del mes siguiente.</p></details>
+      <details><summary>¿Por qué estas cifras pueden diferir de otros reportes?</summary><p>El tablero trabaja con montos sin IGV, solo con el presupuesto de inversiones y con un corte mensual. Un reporte con IGV, de otra fecha o que incluya gasto corriente no va a coincidir. Dentro de SEDAPAR, el tablero y el Control de Inversiones en Excel dan las mismas cifras.</p></details>
+      <details><summary>¿Qué es el avance esperado y por qué es tan alto?</summary><p>Es la parte del año que ya pasó al corte: al 30 de noviembre son 334 de 365 días, o sea 91.5 %. No es una meta: es una referencia para saber si la ejecución va al ritmo del calendario.</p></details>
+      <details><summary>¿Por qué aparece una orden de 2025 en la ejecución de 2026?</summary><p>Porque seguía abierta al 1 de enero. Entra con su saldo pendiente a esa fecha como compromiso de enero, y con sus comprobantes de 2026 como devengado del año. Lo que se devengó en años anteriores no se suma.</p></details>
+      <details><summary>¿Qué significa SIN VÍNCULO?</summary><p>Es una orden de inversión cuyo proyecto del ERP todavía no está asociado a un ítem del PIA. Aparece en la página Alertas y se corrige en el archivo de vínculos. Mientras tanto suma al total del tablero, pero no a ningún proyecto.</p></details>
+      <details><summary>¿Cómo veo las órdenes de un proyecto?</summary><p>En la página Ficha del tablero, escribe la ficha, el nombre del proyecto o el CUI. En la tabla de abajo, despliega el ítem con el signo + para ver cada orden, su proveedor, su fecha y lo devengado.</p></details>
+      <details><summary>¿Cómo veo qué órdenes explican la alerta de un ítem?</summary><p>En la página Alertas del tablero, haz clic en el ítem de la tabla de arriba. La tabla de abajo muestra todas sus órdenes, con o sin alerta, y solo la parte que le corresponde a ese ítem; la fila Total es igual al comprometido y al devengado del ítem. Vuelve a hacer clic en el ítem para ver otra vez todas las órdenes con alerta.</p></details>
+      <details><summary>¿Qué es una orden MAN-…?</summary><p>Es un ajuste manual: ejecución que no viene en los reportes del ERP del año, como viáticos u órdenes de compra de años anteriores. Se registra en la hoja de ajustes del Control de Inversiones y el tablero la muestra como una orden más, con el número de la orden original cuando lo tiene.</p></details>
+      <details><summary>¿A quién consulto si una cifra no me cuadra?</summary><p data-contacto>Al Departamento de Planes y Presupuestos de la Gerencia de Planeamiento y Desarrollo Empresarial, indicando la ficha o el número de orden.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="logo-pie"><img src="data:image/png;base64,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" alt="SEDAPAR S.A."></div>
+        <p data-contacto-pie>Departamento de Planes y Presupuestos · Gerencia de Planeamiento y Desarrollo Empresarial</p>
+        <p style="margin:0">Corte al <b data-corte>30/11/2026</b> · Publicado el <b data-actualizado>14/12/2026</b></p>
+      </div>
+      <div>
+        <h4>Base normativa</h4>
+        <ul>
+          <li><a href="https://www.minsa.gob.pe/presupuestales/doc2021/Normas/Decreto-Legislativo_1440.pdf" target="_blank" rel="noopener">D. Leg. 1440, Sistema Nacional de Presupuesto Público</a></li>
+          <li><a href="https://www.mef.gob.pe/es/por-instrumento/resolucion-directoral/21401-resolucion-directoral-n-034-2019-ef-50-01/file" target="_blank" rel="noopener">Directiva N° 010-2019-EF/50.01 (empresas de gobiernos regionales y locales)</a></li>
+          <li><a href="https://mef.gob.pe/es/ciclo-de-inversion" target="_blank" rel="noopener">MEF: Ciclo de inversión de Invierte.pe</a></li>
+          <li><a href="https://www.mef.gob.pe/contenidos/inv_publica/docs/Metodologias_Generales_PI/Lineamientos_IOARR.pdf" target="_blank" rel="noopener">MEF: Lineamientos para las IOARR</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>En esta página</h4>
+        <ul>
+          <li><a href="#tablero">Tablero interactivo</a></li>
+          <li><a href="#indicadores">Indicadores</a></li>
+          <li><a href="#ciclo">Ciclo del gasto</a></li>
+          <li><a href="#alertas">Alertas</a></li>
+          <li><a href="#glosario">Glosario</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>© <span data-anio-pie>2026</span> SEDAPAR S.A. · Información de gestión con fines de seguimiento interno.</span><span>Elaborado con Power BI</span></div>
+  </div>
+</footer>
+
+<div class="tooltip" id="tt" role="tooltip"></div>
+
+<script>
+(function () {
+  "use strict";
+  const C = CONFIG;
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  const nf0 = new Intl.NumberFormat("es-PE", { maximumFractionDigits: 0 });
+  const nf2 = new Intl.NumberFormat("es-PE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const pct = (x) => (isFinite(x) ? (x * 100).toFixed(1).replace(".", ".") + " %" : "—");
+  const mill = (x) => "S/ " + (x / 1e6).toFixed(2) + " M";
+  const fecha = (iso) => { const [a, m, d] = iso.split("-"); return d + "/" + m + "/" + a; };
+  const div = (a, b) => (b ? a / b : 0);
+
+  /* ---------- Fechas y avance esperado (misma fórmula del tablero) ---------- */
+  const corte = new Date(C.corte + "T00:00:00");
+  const anio = corte.getFullYear();
+  const dias = Math.floor((corte - new Date(anio, 0, 1)) / 864e5) + 1;
+  const esperado = dias / 365;
+  $$("[data-corte]").forEach((e) => (e.textContent = fecha(C.corte)));
+  $$("[data-actualizado]").forEach((e) => (e.textContent = fecha(C.actualizado)));
+  $$("[data-anio]").forEach((e) => (e.textContent = anio));
+  $$("[data-anio-pie]").forEach((e) => (e.textContent = anio));
+  $$("[data-contacto], [data-contacto-pie]").forEach((e) => { if (C.contacto) e.textContent = e.hasAttribute("data-contacto") ? "Al " + C.contacto + ", indicando la ficha o el número de orden." : C.contacto; });
+  document.title = "Ejecución de Inversiones " + anio + " · SEDAPAR S.A.";
+
+  /* ---------- KPIs ---------- */
+  const T = C.totales;
+  const kp = [
+    { t: "PIM", v: T.pim, c: "var(--gris)", sub: "Presupuesto vigente de inversiones", p: 1 },
+    { t: "Certificado", v: T.certificado, c: "var(--celeste)", p: div(T.certificado, T.pim) },
+    { t: "Comprometido", v: T.comprometido, c: "var(--cian)", p: div(T.comprometido, T.pim) },
+    { t: "Devengado", v: T.devengado, c: "var(--verde)", p: div(T.devengado, T.pim), meta: true }
+  ];
+  $("#kpis").innerHTML = kp.map((k, i) => `
+    <div class="kpi rev" style="--c:${k.c}">
+      <div class="k-tit"><span>${k.t}</span>${i ? `<span>${pct(k.p)} del PIM</span>` : ""}</div>
+      <div class="k-val" data-num="${k.v}">S/ 0</div>
+      <div class="k-sub">${k.sub || "Acumulado al corte"}</div>
+      <div class="barra"><span data-w="${Math.min(k.p, 1) * 100}"></span>${k.meta ? `<i class="meta" style="left:${esperado * 100}%" data-t="Esperado ${pct(esperado)}"></i>` : ""}</div>
+    </div>`).join("");
+  const brecha = div(T.devengado, T.pim) - esperado;
+  $("[data-esperado]").textContent = pct(esperado);
+  $("[data-brecha]").textContent = (brecha >= 0 ? "+" : "−") + Math.abs(brecha * 100).toFixed(1) + " pp";
+  $("[data-brecha]").style.color = brecha >= -0.1 * esperado ? "var(--ok)" : brecha >= -0.4 * esperado ? "#B7811B" : "var(--rojo)";
+  $("[data-saldo]").textContent = mill(T.pim - T.devengado);
+
+  function contar(el) {
+    const fin = +el.dataset.num, t0 = performance.now(), dur = 1100;
+    const paso = (t) => {
+      const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = "S/ " + nf0.format(fin * e);
+      if (k < 1) requestAnimationFrame(paso);
+    };
+    requestAnimationFrame(paso);
+  }
+
+  /* ---------- Tablero ---------- */
+  const guias = {
+    resumen: {
+      t: "Resumen", d: "Vista general del avance del año.",
+      ve: ["Tarjetas de PIM, certificado, comprometido y devengado, con su porcentaje sobre el PIM y el avance esperado.",
+           "Ejecución mensual: comprometido y devengado de cada mes.",
+           "Avance acumulado frente al PIM: cómo crece cada etapa en el año; el PIM es la línea punteada.",
+           "% devengado por área, con semáforo y la línea del avance esperado.",
+           "Filtros de año, mes, área, tipo, fondo, CUI y ficha en la cabecera."],
+      q: ["¿Cuánto del PIM ya se ejecutó?", "¿Vamos al ritmo del año?", "¿En qué meses se concentró la ejecución?", "¿Qué áreas y proyectos van más atrasados?"],
+      tip: "Si eliges un mes, las tarjetas muestran lo acumulado hasta ese mes. Los gráficos mensuales siguen mostrando todo el año."
+    },
+    ficha: {
+      t: "Ficha", d: "Detalle de uno o varios proyectos.",
+      ve: ["Buscadores por ficha, nombre del proyecto y CUI, además de área, tipo y fondo.",
+           "Tarjetas del proyecto: PIM, certificado, comprometido, devengado y % devengado; fechas del primer y del último certificado, y del último devengado.",
+           "Tabla de ítems: ID_ITEM, CUI, centro de costo y montos.",
+           "Matriz ítem → órdenes: proveedor, fecha, certificado, comprometido, devengado y % devengado de cada orden."],
+      q: ["¿Qué órdenes atienden este proyecto y con qué proveedor?", "¿Cuánto del certificado ya está comprometido?", "¿Cuándo fue el último devengado?"],
+      tip: "Despliega el signo + de un ítem para ver sus órdenes. Para elegir varias fichas a la vez, mantén presionada la tecla Ctrl."
+    },
+    areas: {
+      t: "Áreas", d: "Avance por área usuaria (centro de costo).",
+      ve: ["Avance por área: PIM, certificado, comprometido, devengado y % devengado de cada área, que se despliega en fichas y proyectos.",
+           "Gráfico de barras del PIM por área.",
+           "Tamaño frente a avance: cada burbuja es un área; a la derecha, más PIM; arriba, más avance; el tamaño es lo comprometido por devengar."],
+      q: ["¿Qué área tiene más presupuesto y menos avance?", "¿Dónde conviene poner atención primero?", "¿Qué fichas explican el atraso de un área?"],
+      tip: "Las burbujas que quedan a la derecha y por debajo de la línea punteada son áreas con mucho presupuesto y poco devengado."
+    },
+    alertas: {
+      t: "Alertas", d: "Control de calidad: qué ítems y qué órdenes conviene revisar.",
+      ve: ["Ítems con alerta: PIM, certificado, comprometido, devengado y el motivo de la alerta de cada ítem.",
+           "Órdenes con alerta: proveedor, ítems a los que va, fecha, estado, montos y el detalle de cada alerta.",
+           "Al hacer clic en un ítem, la tabla de abajo muestra todas sus órdenes, del ERP y ajustes manuales (MAN-…), y su total coincide con el ítem.",
+           "Botones Crítica y Revisar: filtran solo la tabla de órdenes."],
+      q: ["¿Qué órdenes explican que un ítem tenga más comprometido que certificado?", "¿Hay órdenes sin vínculo al PIA?", "¿Se devengó más de lo comprometido en alguna orden?"],
+      tip: "Haz clic en un ítem para ver sus órdenes y otra vez en el mismo ítem para volver a la lista completa. Para conciliar un ítem, no elijas Crítica ni Revisar: así el total de abajo es igual al de arriba."
+    }
+  };
+  const lienzo = $("#lienzo");
+  let iframe = null, actual = C.pages[0].id;
+  function urlPagina(p) {
+    if (!C.powerBiUrl) return "";
+    let u = C.powerBiUrl.trim();
+    if (p.pageName) u += (u.includes("?") ? "&" : "?") + "pageName=" + encodeURIComponent(p.pageName);
+    return u;
+  }
+  function pintarGuia(id) {
+    const g = guias[id] || { t: id, d: "", ve: [], q: [], tip: "" };
+    $("#guia").innerHTML = `
+      <h3>${g.t}</h3><p class="desc">${g.d}</p>
+      <h4>Qué muestra</h4><ul>${g.ve.map((x) => `<li>${x}</li>`).join("")}</ul>
+      <h4>Responde a</h4><ul>${g.q.map((x) => `<li>${x}</li>`).join("")}</ul>
+      ${g.tip ? `<div class="tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7V17h8v-2.3A7 7 0 0012 2z"/></svg><span>${g.tip}</span></div>` : ""}`;
+  }
+  function mostrar(id, cargar) {
+    actual = id;
+    const p = C.pages.find((x) => x.id === id) || C.pages[0];
+    $$(".tab").forEach((b) => b.setAttribute("aria-selected", b.dataset.id === id ? "true" : "false"));
+    $("#marco-tit").textContent = p.label;
+    pintarGuia(id);
+    const u = urlPagina(p);
+    $("#btn-nueva").href = u || "#";
+    $("#btn-nueva").style.display = u ? "" : "none";
+    if (!u) return;
+    $("#vacio").style.display = "none";
+    if (!iframe) {
+      iframe = document.createElement("iframe");
+      iframe.title = "Tablero de ejecución de inversiones (Power BI)";
+      iframe.setAttribute("allowfullscreen", "true");
+      iframe.loading = "lazy";
+      lienzo.appendChild(iframe);
+      iframe.src = u;
+    } else if (cargar && C.pages.some((x) => x.pageName) && iframe.src !== u) {
+      // Si se configuraron nombres de página, cada pestaña abre su página
+      // (una pestaña sin nombre abre la página inicial del informe).
+      iframe.src = u;
+    }
+  }
+  $("#tabs").innerHTML = C.pages.map((p) => `<button class="tab" role="tab" type="button" data-id="${p.id}" aria-selected="false">${p.label}</button>`).join("");
+  $$(".tab").forEach((b) => b.addEventListener("click", () => mostrar(b.dataset.id, true)));
+  $("#tabs").addEventListener("keydown", (e) => {
+    const tabs = $$(".tab"), i = tabs.findIndex((t) => t.dataset.id === actual);
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      const j = (i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+      tabs[j].focus(); mostrar(tabs[j].dataset.id, true);
+    }
+  });
+  mostrar(actual, false);
+  $("#btn-full").addEventListener("click", () => {
+    const m = $("#marco");
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (m.requestFullscreen) m.requestFullscreen();
+  });
+
+  /* ---------- Simulador ---------- */
+  const leer = (id) => { const v = parseFloat(String($(id).value).replace(/[^\d.]/g, "")); return isNaN(v) ? 0 : v; };
+  function color(p) { return p >= esperado * 0.9 ? "var(--ok)" : p >= esperado * 0.6 ? "var(--ambar)" : "var(--rojo)"; }
+  function simular() {
+    const pim = leer("#s-pim"), ce = leer("#s-cert"), co = leer("#s-comp"), de = leer("#s-dev");
+    const filas = [["% Certificado", div(ce, pim), "var(--celeste)"], ["% Comprometido", div(co, pim), "var(--cian)"], ["% Devengado", div(de, pim), "var(--verde)"]];
+    const pd = div(de, pim), col = color(pd);
+    const txt = !pim ? "Escribe el PIM para calcular." :
+      pd >= esperado * 0.9 ? "Va al ritmo del año." :
+      pd >= esperado * 0.6 ? "Va algo atrasado frente al calendario." : "Va muy atrasado frente al calendario.";
+    const avisos = [];
+    if (ce > pim + 1) avisos.push("el certificado supera al PIM");
+    if (co > ce + 1) avisos.push("lo comprometido supera a lo certificado");
+    if (de > co + 1) avisos.push("lo devengado supera a lo comprometido");
+    $("#s-res").innerHTML = filas.map(([n, p, c]) => `
+      <div class="fila"><span>${n}</span><div class="barra" style="--c:${c}"><span style="width:${Math.min(p, 1) * 100}%"></span>${n.includes("Dev") ? `<i class="meta" style="left:${esperado * 100}%" data-t=""></i>` : ""}</div><b style="text-align:right">${pct(p)}</b></div>`).join("") + `
+      <div class="fila"><span>Brecha</span><span style="color:var(--texto-2);font-size:.82rem">frente al esperado de ${pct(esperado)}</span><b style="text-align:right">${pim ? ((pd - esperado) * 100).toFixed(1) + " pp" : "—"}</b></div>
+      <div class="estado" style="background:${pim ? col : "var(--fondo)"};color:${pim && col !== "var(--ambar)" ? "#fff" : "var(--azul-noche)"}">${txt}${avisos.length ? "<br><small>Alerta: " + avisos.join("; ") + ".</small>" : ""}</div>
+      <div style="font-size:.8rem;color:var(--texto-2)">Saldo por certificar: S/ ${nf0.format(Math.max(pim - ce, 0))} · Certificado sin comprometer: S/ ${nf0.format(Math.max(ce - co, 0))} · Por devengar: S/ ${nf0.format(Math.max(co - de, 0))}</div>`;
+  }
+  $$("#sim input").forEach((i) => {
+    i.addEventListener("input", simular);
+    i.addEventListener("blur", () => { const v = leer("#" + i.id); i.value = v ? nf0.format(v) : ""; });
+  });
+  simular();
+
+  /* ---------- Ciclo del gasto ---------- */
+  const pasos = [
+    { n: "1", t: "Presupuesto", s: "PIA → PIM", c: "var(--gris)",
+      ley: "Directiva N° 010-2019-EF/50.01 · Arts. 5, 12, 13 y 15",
+      d: "El Presupuesto Institucional de Apertura (PIA) lo aprueba el Directorio antes del 15 de diciembre del año anterior. Durante el año se modifica con créditos suplementarios, habilitaciones y anulaciones. El presupuesto vigente después de esas modificaciones es el que el tablero llama PIM.",
+      cita: "Las anulaciones de gasto de capital no pueden financiar gasto corriente (Art. 13.2 c).",
+      sed: ["Columna PIM / Marco presupuestal de cada ID_ITEM en el Control de Inversiones.", "Es la base de todos los porcentajes del tablero."] },
+    { n: "2", t: "Certificación", s: "Reserva el crédito", c: "var(--celeste)",
+      ley: "D. Leg. 1440 · Art. 41 · Directiva 010-2019 · Art. 9.1",
+      d: "Acto de administración que garantiza que existe crédito presupuestario disponible y libre de afectación. Es requisito previo para realizar un gasto, contratar o asumir un compromiso, y reserva el crédito hasta que el compromiso se perfecciona.",
+      cita: "Sin certificación no se puede emitir una orden de servicio ni de compra.",
+      sed: ["Certificados CP y SP registrados en la hoja CERTIFICACIONES del Control de Inversiones.", "En el tablero: Certificado y % certificado; fechas del primer y del último certificado en Ficha."] },
+    { n: "3", t: "Compromiso", s: "Se contrata", c: "var(--cian)",
+      ley: "D. Leg. 1440 · Art. 42 · Directiva 010-2019 · Art. 9.2",
+      d: "Acto por el que se acuerda la realización de un gasto por un monto determinado o determinable, luego de cumplir los trámites legales. Se registra por el monto anualizado y afecta el crédito presupuestario certificado.",
+      cita: "Ningún compromiso puede superar el certificado que lo respalda.",
+      sed: ["Órdenes de servicio (OS) y de compra (OC) aprobadas en el ERP, sin IGV, en el mes de la orden.", "Órdenes de años anteriores abiertas: su saldo al 1 de enero."] },
+    { n: "4", t: "Devengado", s: "Se recibe", c: "var(--verde)",
+      ley: "D. Leg. 1440 · Art. 43 · Directiva 010-2019 · Art. 9.3",
+      d: "Acto por el que se reconoce una obligación de pago, previa acreditación documental de la entrega del bien o servicio o del avance de obra. El área usuaria verifica la prestación y da la conformidad.",
+      cita: "La ejecución del gasto de las empresas se registra sobre la base de los montos devengados del periodo (Art. 20.1).",
+      sed: ["OS: comprobantes en estado Facturado, en su mes y sin IGV.", "OC: órdenes completadas o cerradas en el reporte Devengado de Bienes.", "Es el indicador principal del tablero."] }
+  ];
+  $("#ciclo-pasos").innerHTML = pasos.map((p, i) => `<button class="paso" role="tab" type="button" data-i="${i}" aria-selected="${i === 3}" style="--c:${p.c}"><span class="n">${p.n}</span><b>${p.t}</b><small>${p.s}</small></button>`).join("");
+  function verPaso(i) {
+    const p = pasos[i];
+    $$(".paso").forEach((b) => b.setAttribute("aria-selected", +b.dataset.i === i ? "true" : "false"));
+    $("#ciclo-det").innerHTML = `
+      <div class="izq"><span class="ley">${p.ley}</span><h3>${p.n}. ${p.t}</h3><p style="color:var(--texto-2)">${p.d}</p><blockquote>${p.cita}</blockquote></div>
+      <div class="der"><h4>En SEDAPAR y en el tablero</h4><ul>${p.sed.map((x) => `<li>${x}</li>`).join("")}</ul></div>`;
+  }
+  $$(".paso").forEach((b) => b.addEventListener("click", () => verPaso(+b.dataset.i)));
+  verPaso(3);
+
+  const emb = [["PIM", T.pim, "var(--gris)"], ["Certificado", T.certificado, "var(--celeste)"], ["Comprometido", T.comprometido, "var(--cian)"], ["Devengado", T.devengado, "var(--verde)"]];
+  const gaps = ["Saldo por certificar", "Certificado sin comprometer", "Comprometido por devengar"];
+  $("#embudo").innerHTML = emb.map(([n, v, c], i) => `
+    <div class="emb-fila"><span class="lbl">${n}</span><div><div class="bar" style="--c:${c}" data-w="${div(v, T.pim) * 100}">${pct(div(v, T.pim))}</div></div><span class="val">S/ ${nf0.format(v)}</span></div>
+    ${i < 3 ? `<div class="emb-gap">${gaps[i]}: <b>S/ ${nf0.format(Math.max(v - emb[i + 1][1], 0))}</b></div>` : ""}`).join("");
+
+  /* ---------- Áreas ---------- */
+  const tt = $("#tt");
+  let escala = "pct", orden = "pim";
+  function pintarAreas() {
+    const box = $("#areas-graf");
+    if (!C.areas || !C.areas.length) { $("#areas").style.display = "none"; return; }
+    const rows = C.areas.map(([n, pim, ce, co, de]) => ({ n, pim, ce, co, de, p: div(de, pim) }));
+    rows.sort((a, b) => (orden === "pim" ? b.pim - a.pim : a.p - b.p));
+    const max = Math.max(...rows.map((r) => r.pim));
+    box.innerHTML = rows.map((r, i) => {
+      const base = escala === "pct" ? r.pim : max;
+      const w = (x) => (base ? (Math.max(x, 0) / base) * 100 : 0);
+      // Cada etapa se recorta al PIM, para que la barra nunca pase del 100 %
+      const de = Math.min(r.de, r.pim), co = Math.min(Math.max(r.co, de), r.pim), ce = Math.min(Math.max(r.ce, co), r.pim);
+      const segs = [[de, "var(--verde)"], [co - de, "var(--cian)"], [ce - co, "var(--celeste)"], [r.pim - ce, "var(--gris-claro)"]];
+      let left = 0;
+      const html = segs.map(([v, c]) => { const ww = w(v); const s = `<span class="seg-b" style="left:${left}%;width:${ww}%;background:${c}"></span>`; left += ww; return s; }).join("");
+      const espLeft = escala === "pct" ? esperado * 100 : w(r.pim * esperado);
+      return `<div class="a-fila" data-i="${i}">
+        <div class="a-nom">${r.n}<small>PIM S/ ${nf0.format(r.pim)}</small></div>
+        <div class="a-bar">${html}<i class="esp" style="left:${espLeft}%"></i></div>
+        <div class="a-pct"><span class="pill" style="background:${color(r.p)}"></span>${pct(r.p)}</div></div>`;
+    }).join("");
+    $$(".a-fila", box).forEach((el) => {
+      const r = rows[+el.dataset.i];
+      el.addEventListener("mousemove", (e) => {
+        tt.innerHTML = `<b>${r.n}</b><br>PIM: S/ ${nf2.format(r.pim)}<br>Certificado: S/ ${nf2.format(r.ce)} (${pct(div(r.ce, r.pim))})<br>Comprometido: S/ ${nf2.format(r.co)} (${pct(div(r.co, r.pim))})<br>Devengado: S/ ${nf2.format(r.de)} (${pct(r.p)})<br>Por devengar: S/ ${nf2.format(r.pim - r.de)}${r.co > r.ce + 1 ? "<br><b>Ojo:</b> lo comprometido supera a lo certificado" : ""}`;
+        tt.style.opacity = 1;
+        const x = Math.min(e.clientX + 16, window.innerWidth - 300);
+        tt.style.left = x + "px"; tt.style.top = e.clientY + 16 + "px";
+      });
+      el.addEventListener("mouseleave", () => (tt.style.opacity = 0));
+    });
+  }
+  $$("[data-escala]").forEach((b) => b.addEventListener("click", () => { escala = b.dataset.escala; $$("[data-escala]").forEach((x) => x.setAttribute("aria-pressed", x === b)); pintarAreas(); }));
+  $$("[data-orden]").forEach((b) => b.addEventListener("click", () => { orden = b.dataset.orden; $$("[data-orden]").forEach((x) => x.setAttribute("aria-pressed", x === b)); pintarAreas(); }));
+  pintarAreas();
+
+  /* ---------- Código ID_ITEM ---------- */
+  const expl = {
+    cui: "<b>2382190 · CUI.</b> Código Único de Inversiones del Banco de Inversiones del MEF. Identifica la inversión durante todo su ciclo; en el tablero se usa para buscar el proyecto.",
+    tipo: "<b>OB · Tipo de ítem.</b> Indica qué se ejecuta con esa línea del presupuesto: obra (OB), bienes de capital (BC), pre inversión (PI) o transferencia (DO).",
+    corr: "<b>01 · Correlativo.</b> Distingue varias líneas del mismo CUI y tipo, por ejemplo cuando una inversión tiene más de un componente presupuestal."
+  };
+  $$("#codigo [data-k]").forEach((s) => {
+    const f = () => { $$("#codigo [data-k]").forEach((x) => x.classList.toggle("on", x === s)); $("#exp-cod").innerHTML = expl[s.dataset.k]; };
+    s.addEventListener("mouseenter", f); s.addEventListener("focus", f); s.addEventListener("click", f);
+  });
+
+  /* ---------- Alertas ---------- */
+  const alertas = [
+    ["Sin vínculo al PIA", "c", "La orden es de un proyecto del ERP que no está asociado a ningún ID_ITEM.", "Asignar el proyecto a su ID_ITEM en el archivo de vínculos, o marcarlo como NO INVERSIÓN."],
+    ["Devengado mayor que el compromiso", "c", "Se reconoció más de lo que dice la orden.", "Revisar si falta una ampliación de la orden o si hay un comprobante mal asignado."],
+    ["Su proyecto (CUI) no tiene certificado", "c", "Ningún ítem del proyecto (mismo CUI) tiene certificado registrado en el año. No se evalúa en órdenes de años anteriores ni en ajustes manuales.", "Verificar que el certificado del proyecto esté registrado en el Control de Inversiones."],
+    ["Comprometida antes del mes de su primer certificado", "c", "La orden es anterior al primer certificado de su proyecto (CUI). No se evalúa en órdenes de años anteriores ni en ajustes manuales.", "Revisar la fecha de la orden o el certificado que la respalda."],
+    ["Monto atípico", "r", "La orden es mucho más grande que lo usual entre las de su tipo (en escala logarítmica). Suele tratarse de contratos de obra. No se evalúa en ajustes manuales.", "Confirmar que el monto y el ítem sean correctos. Si lo son, no requiere acción."],
+    ["Fecha de compromiso corregida", "r", "El primer devengado es anterior a la fecha de la orden; se usó la fecha de aprobación.", "Informativa: la orden se ubicó en el mes correcto."],
+    ["Tiene devengado del año anterior", "r", "Una orden del año tiene comprobantes de años anteriores.", "Informativa: ese devengado no suma al año."],
+    ["No cuenta en la ejecución", "r", "La orden está anulada o en preparación.", "Informativa: se muestra para que no desaparezca si ya tenía movimientos."],
+    ["Estado tomado del reporte mensual", "r", "La OS no figura en el reporte Comprometido y pagado; su estado se tomó del reporte mensual.", "Suele ser una orden aprobada después del corte. Se aclara en el siguiente mes."],
+    ["Comprometido mayor que lo certificado", "i", "El ítem tiene más órdenes que certificados. Suele deberse a saldos de órdenes de años anteriores (fecha 01/01) que no tienen certificado del año.", "Hacer clic en el ítem para ver sus órdenes. Registrar el certificado faltante, o anular en el ERP los saldos que ya no se ejecutarán."],
+    ["Comprometido mayor que el PIM", "i", "Lo contratado supera el presupuesto del ítem.", "Evaluar una modificación presupuestaria."],
+    ["Certificado mayor que el PIM", "i", "Se certificó más que el presupuesto del ítem.", "Revisar los certificados o el PIM del ítem."],
+    ["Devengado mayor que lo comprometido", "i", "En el ítem se reconoció más que lo contratado.", "Hacer clic en el ítem para ver qué órdenes tienen devengado y revisar sus comprobantes."],
+    ["No cuadra con el control", "i", "El comprometido o el devengado del ERP no coincide con el registrado en el Control de Inversiones.", "Actualizar primero el Control de Inversiones y luego el tablero. Si sigue, conciliar las órdenes del ítem entre ambos."],
+    ["Certificado sin comprometer hace más de 90 días", "i", "Hay crédito reservado que no se convirtió en orden.", "Confirmar si el proceso sigue o liberar el certificado."],
+    ["PIM sin certificar", "i", "El ítem tiene presupuesto pero ningún certificado.", "Confirmar con el área usuaria el inicio del proceso."]
+  ];
+  const nomNiv = { c: "Crítica", r: "Revisar", i: "Ítem" };
+  let fNiv = "todas", fTxt = "";
+  function pintarAlertas() {
+    const q = fTxt.trim().toLowerCase();
+    const rows = alertas.filter(([a, n, s, h]) => (fNiv === "todas" || n === fNiv) && (!q || (a + s + h).toLowerCase().includes(q)));
+    $("#al-body").innerHTML = rows.length ? rows.map(([a, n, s, h]) => `<tr><td><b>${a}</b></td><td><span class="nivel ${n}">${nomNiv[n]}</span></td><td>${s}</td><td>${h}</td></tr>`).join("")
+      : `<tr><td colspan="4" style="color:var(--texto-2)">No hay alertas que coincidan.</td></tr>`;
+  }
+  $$("[data-niv]").forEach((b) => b.addEventListener("click", () => { fNiv = b.dataset.niv; $$("[data-niv]").forEach((x) => x.setAttribute("aria-pressed", x === b)); pintarAlertas(); }));
+  $("#al-buscar").addEventListener("input", (e) => { fTxt = e.target.value; pintarAlertas(); });
+  pintarAlertas();
+
+  /* ---------- Glosario ---------- */
+  const glos = [
+    ["PIA", "Presupuesto Institucional de Apertura: el presupuesto aprobado por el Directorio para el inicio del año."],
+    ["PIM", "Presupuesto vigente después de las modificaciones del año. Es la base de los porcentajes del tablero."],
+    ["Certificado de crédito presupuestario", "Documento que garantiza que hay presupuesto disponible y lo reserva antes de contratar. En SEDAPAR se registran como CP y SP."],
+    ["Previsión presupuestaria", "Constancia de que el gasto de un contrato que pasa al año siguiente se considerará en ese presupuesto."],
+    ["Compromiso", "Acuerdo de un gasto por un monto determinado. En el tablero: órdenes de servicio y de compra aprobadas."],
+    ["Devengado", "Reconocimiento de la obligación de pago cuando el bien o servicio ya se recibió y tiene conformidad."],
+    ["OS", "Orden de servicio: contrata servicios, consultorías y obras por valorizaciones."],
+    ["OC", "Orden de compra: adquiere bienes, como equipos, medidores o materiales."],
+    ["CUI", "Código Único de Inversiones del Banco de Inversiones del MEF."],
+    ["ID_ITEM", "Código de la línea del presupuesto de inversiones: CUI, tipo de ítem y correlativo (por ejemplo, 2382190_OB_01)."],
+    ["Ficha PMO", "Código del proyecto en el Plan Maestro Optimizado de la empresa."],
+    ["Proyecto ERP (Spring)", "Código con que el ERP identifica el proyecto en cada orden. Se usa para vincular la orden con su ID_ITEM."],
+    ["Centro de costo / Área", "Área usuaria responsable de la inversión."],
+    ["Fondo", "Fuente con que se financia la inversión."],
+    ["Fecha de corte", "Último día del mes cerrado. Todo lo registrado hasta esa fecha entra en el tablero."],
+    ["Avance esperado", "Parte del año transcurrida al corte (días transcurridos ÷ 365)."],
+    ["Brecha de devengado", "Diferencia entre el % devengado y el avance esperado, en puntos porcentuales."],
+    ["Saldo por devengar", "PIM menos devengado: lo que falta ejecutar del presupuesto del año."],
+    ["Comprometido por devengar", "Órdenes emitidas cuyo bien o servicio aún no se recibe."],
+    ["IOARR", "Inversiones de optimización, ampliación marginal, reposición y rehabilitación, reconocidas por Invierte.pe."],
+    ["Invierte.pe", "Sistema Nacional de Programación Multianual y Gestión de Inversiones."],
+    ["SIN VÍNCULO", "Orden de inversión cuyo proyecto del ERP aún no está asociado a un ítem del PIA."],
+    ["Sin IGV", "Todos los montos del tablero excluyen el impuesto general a las ventas."]
+  ];
+  function pintarGlosario() {
+    const q = $("#g-buscar").value.trim().toLowerCase();
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const mark = (s) => (q ? s.replace(new RegExp("(" + esc(q) + ")", "gi"), "<mark>$1</mark>") : s);
+    const rows = glos.filter(([t, d]) => !q || (t + " " + d).toLowerCase().includes(q));
+    $("#glosario-lista").innerHTML = rows.map(([t, d]) => `<div class="card term"><dt>${mark(t)}</dt><dd>${mark(d)}</dd></div>`).join("");
+    $("#g-vacio").style.display = rows.length ? "none" : "block";
+  }
+  $("#g-buscar").addEventListener("input", pintarGlosario);
+  pintarGlosario();
+
+  /* ---------- Menú, sección activa y animaciones ---------- */
+  const bm = $(".btn-menu"), menu = $("#menu");
+  bm.addEventListener("click", () => { const a = menu.classList.toggle("abierto"); bm.setAttribute("aria-expanded", a); });
+  $$("#menu a").forEach((a) => a.addEventListener("click", () => { menu.classList.remove("abierto"); bm.setAttribute("aria-expanded", "false"); }));
+  const enlaces = $$("#menu a");
+  const secs = enlaces.map((a) => $(a.getAttribute("href"))).filter(Boolean);
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((ents) => {
+      ents.forEach((e) => { if (e.isIntersecting) enlaces.forEach((a) => a.classList.toggle("activo", a.getAttribute("href") === "#" + e.target.id)); });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    secs.forEach((s) => io.observe(s));
+
+    const vis = new IntersectionObserver((ents) => {
+      ents.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        el.classList.add("vis");
+        $$("[data-w]", el).forEach((b) => (b.style.width = b.dataset.w + "%"));
+        $$("[data-num]", el).forEach(contar);
+        if (el.matches("[data-num]")) contar(el);
+        vis.unobserve(el);
+      });
+    }, { threshold: 0.15 });
+    $$(".rev, #embudo, .kpi").forEach((el) => vis.observe(el));
+    $$(".card, .fase").forEach((el) => { if (!el.classList.contains("rev")) { el.classList.add("rev"); vis.observe(el); } });
+  } else {
+    $$("[data-w]").forEach((b) => (b.style.width = b.dataset.w + "%"));
+    $$("[data-num]").forEach((el) => (el.textContent = "S/ " + nf0.format(+el.dataset.num)));
+    $$(".rev").forEach((el) => el.classList.add("vis"));
+  }
+})();
+</script>
+</body>
+</html>
