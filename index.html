@@ -345,7 +345,7 @@ const CONFIG = {
 
   // 4. Totales del corte (cópialos de la fila Total de la página Áreas del tablero)
   totales: {
-    pim:          120427540.00,
+    pim:          120415144.00,
     certificado:   95835316.81,
     comprometido:  63861906.53,
     devengado:     60574482.07
@@ -579,13 +579,13 @@ const CONFIG = {
 <section class="bloque" id="alertas">
   <div class="wrap">
     <div class="sec-head"><div><span class="etq">Control de calidad</span><h2>Qué significa cada alerta</h2>
-    <p>La página Alertas del tablero revisa cada ítem y cada orden. <b>Crítica</b> pide una acción; <b>Revisar</b> es informativa y señala algo distinto que conviene conocer. En el tablero, al hacer clic en un ítem se ven abajo todas las órdenes que lo componen.</p></div></div>
+    <p>La página Alertas del tablero revisa cada proyecto (CUI) y cada orden. <b>Crítica</b> pide una acción; <b>Revisar</b> es informativa y señala algo distinto que conviene conocer. En el tablero, al hacer clic en un proyecto se ven abajo todas las órdenes que lo componen.</p></div></div>
     <div class="card" style="padding:20px">
       <div class="filtros">
         <button class="f-chip" type="button" aria-pressed="true" data-niv="todas">Todas</button>
         <button class="f-chip" type="button" aria-pressed="false" data-niv="c">Crítica</button>
         <button class="f-chip" type="button" aria-pressed="false" data-niv="r">Revisar</button>
-        <button class="f-chip" type="button" aria-pressed="false" data-niv="i">De ítem</button>
+        <button class="f-chip" type="button" aria-pressed="false" data-niv="i">De proyecto</button>
         <label class="buscar"><span class="sr">Buscar alerta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="al-buscar" type="search" placeholder="Buscar alerta…"></label>
       </div>
       <div class="tabla-wrap">
@@ -650,7 +650,7 @@ const CONFIG = {
       <details><summary>¿Por qué aparece una orden de 2025 en la ejecución de 2026?</summary><p>Porque seguía abierta al 1 de enero. Entra con su saldo pendiente a esa fecha como compromiso de enero, y con sus comprobantes de 2026 como devengado del año. Lo que se devengó en años anteriores no se suma.</p></details>
       <details><summary>¿Qué significa SIN VÍNCULO?</summary><p>Es una orden de inversión cuyo proyecto del ERP todavía no está asociado a un ítem del PIA. Aparece en la página Alertas y se corrige en el archivo de vínculos. Mientras tanto suma al total del tablero, pero no a ningún proyecto.</p></details>
       <details><summary>¿Cómo veo las órdenes de un proyecto?</summary><p>En la página Ficha del tablero, escribe la ficha, el nombre del proyecto o el CUI. En la tabla de abajo, despliega el ítem con el signo + para ver cada orden, su proveedor, su fecha y lo devengado.</p></details>
-      <details><summary>¿Cómo veo qué órdenes explican la alerta de un ítem?</summary><p>En la página Alertas del tablero, haz clic en el ítem de la tabla de arriba. La tabla de abajo muestra todas sus órdenes, con o sin alerta, y solo la parte que le corresponde a ese ítem; la fila Total es igual al comprometido y al devengado del ítem. Vuelve a hacer clic en el ítem para ver otra vez todas las órdenes con alerta.</p></details>
+      <details><summary>¿Cómo veo qué órdenes explican la alerta de un proyecto?</summary><p>En la página Alertas del tablero, haz clic en el proyecto de la tabla de arriba. La tabla de abajo muestra todas sus órdenes, con o sin alerta, y solo la parte que le corresponde a ese proyecto; la fila Total es igual al comprometido y al devengado del proyecto. Vuelve a hacer clic en el proyecto para ver otra vez todas las órdenes con alerta.</p></details>
       <details><summary>¿Qué es una orden MAN-…?</summary><p>Es un ajuste manual: ejecución que no viene en los reportes del ERP del año, como viáticos u órdenes de compra de años anteriores. Se registra en la hoja de ajustes del Control de Inversiones y el tablero la muestra como una orden más, con el número de la orden original cuando lo tiene.</p></details>
       <details><summary>¿A quién consulto si una cifra no me cuadra?</summary><p data-contacto>Al Departamento de Planes y Presupuestos de la Gerencia de Planeamiento y Desarrollo Empresarial, indicando la ficha o el número de orden.</p></details>
     </div>
@@ -778,13 +778,13 @@ const CONFIG = {
       tip: "Las burbujas que quedan a la derecha y por debajo de la línea punteada son áreas con mucho presupuesto y poco devengado."
     },
     alertas: {
-      t: "Alertas", d: "Control de calidad: qué ítems y qué órdenes conviene revisar.",
-      ve: ["Ítems con alerta: PIM, certificado, comprometido, devengado y el motivo de la alerta de cada ítem.",
-           "Órdenes con alerta: proveedor, ítems a los que va, fecha, estado, montos y el detalle de cada alerta.",
-           "Al hacer clic en un ítem, la tabla de abajo muestra todas sus órdenes, del ERP y ajustes manuales (MAN-…), y su total coincide con el ítem.",
+      t: "Alertas", d: "Control de calidad: qué proyectos (CUI) y qué órdenes conviene revisar.",
+      ve: ["Proyectos con alerta: PIM, certificado, comprometido, devengado y el motivo de la alerta de cada proyecto (CUI).",
+           "Órdenes con alerta: proveedor, proyectos a los que va, fecha, estado, montos y el detalle de cada alerta.",
+           "Al hacer clic en un proyecto, la tabla de abajo muestra todas sus órdenes, del ERP y ajustes manuales (MAN-…), y su total coincide con el proyecto.",
            "Botones Crítica y Revisar: filtran solo la tabla de órdenes."],
-      q: ["¿Qué órdenes explican que un ítem tenga más comprometido que certificado?", "¿Hay órdenes sin vínculo al PIA?", "¿Se devengó más de lo comprometido en alguna orden?"],
-      tip: "Haz clic en un ítem para ver sus órdenes y otra vez en el mismo ítem para volver a la lista completa. Para conciliar un ítem, no elijas Crítica ni Revisar: así el total de abajo es igual al de arriba."
+      q: ["¿Qué órdenes explican que un proyecto tenga más comprometido que certificado?", "¿Hay órdenes sin vínculo al PIA?", "¿Se devengó más de lo comprometido en alguna orden?"],
+      tip: "Haz clic en un proyecto para ver sus órdenes y otra vez en el mismo proyecto para volver a la lista completa. Para conciliar un proyecto, no elijas Crítica ni Revisar: así el total de abajo es igual al de arriba."
     }
   };
   const lienzo = $("#lienzo");
@@ -962,22 +962,22 @@ const CONFIG = {
   const alertas = [
     ["Sin vínculo al PIA", "c", "La orden es de un proyecto del ERP que no está asociado a ningún ID_ITEM.", "Asignar el proyecto a su ID_ITEM en el archivo de vínculos, o marcarlo como NO INVERSIÓN."],
     ["Devengado mayor que el compromiso", "c", "Se reconoció más de lo que dice la orden.", "Revisar si falta una ampliación de la orden o si hay un comprobante mal asignado."],
-    ["Su proyecto (CUI) no tiene certificado", "c", "Ningún ítem del proyecto (mismo CUI) tiene certificado registrado en el año. No se evalúa en órdenes de años anteriores ni en ajustes manuales.", "Verificar que el certificado del proyecto esté registrado en el Control de Inversiones."],
+    ["Su proyecto (CUI) no tiene certificado", "c", "El proyecto (CUI) no tiene ningún certificado registrado en el año. No se evalúa en órdenes de años anteriores ni en ajustes manuales.", "Verificar que el certificado del proyecto esté registrado en el Control de Inversiones."],
     ["Comprometida antes del mes de su primer certificado", "c", "La orden es anterior al primer certificado de su proyecto (CUI). No se evalúa en órdenes de años anteriores ni en ajustes manuales.", "Revisar la fecha de la orden o el certificado que la respalda."],
-    ["Monto atípico", "r", "La orden es mucho más grande que lo usual entre las de su tipo (en escala logarítmica). Suele tratarse de contratos de obra. No se evalúa en ajustes manuales.", "Confirmar que el monto y el ítem sean correctos. Si lo son, no requiere acción."],
+    ["Monto atípico", "r", "La orden es mucho más grande que lo usual entre las de su tipo (en escala logarítmica). Suele tratarse de contratos de obra. No se evalúa en ajustes manuales.", "Confirmar que el monto y el proyecto sean correctos. Si lo son, no requiere acción."],
     ["Fecha de compromiso corregida", "r", "El primer devengado es anterior a la fecha de la orden; se usó la fecha de aprobación.", "Informativa: la orden se ubicó en el mes correcto."],
     ["Tiene devengado del año anterior", "r", "Una orden del año tiene comprobantes de años anteriores.", "Informativa: ese devengado no suma al año."],
     ["No cuenta en la ejecución", "r", "La orden está anulada o en preparación.", "Informativa: se muestra para que no desaparezca si ya tenía movimientos."],
     ["Estado tomado del reporte mensual", "r", "La OS no figura en el reporte Comprometido y pagado; su estado se tomó del reporte mensual.", "Suele ser una orden aprobada después del corte. Se aclara en el siguiente mes."],
-    ["Comprometido mayor que lo certificado", "i", "El ítem tiene más órdenes que certificados. Suele deberse a saldos de órdenes de años anteriores (fecha 01/01) que no tienen certificado del año.", "Hacer clic en el ítem para ver sus órdenes. Registrar el certificado faltante, o anular en el ERP los saldos que ya no se ejecutarán."],
-    ["Comprometido mayor que el PIM", "i", "Lo contratado supera el presupuesto del ítem.", "Evaluar una modificación presupuestaria."],
-    ["Certificado mayor que el PIM", "i", "Se certificó más que el presupuesto del ítem.", "Revisar los certificados o el PIM del ítem."],
-    ["Devengado mayor que lo comprometido", "i", "En el ítem se reconoció más que lo contratado.", "Hacer clic en el ítem para ver qué órdenes tienen devengado y revisar sus comprobantes."],
-    ["No cuadra con el control", "i", "El comprometido o el devengado del ERP no coincide con el registrado en el Control de Inversiones.", "Actualizar primero el Control de Inversiones y luego el tablero. Si sigue, conciliar las órdenes del ítem entre ambos."],
+    ["Comprometido mayor que lo certificado", "i", "El proyecto (CUI) tiene más órdenes que certificados. Suele deberse a saldos de órdenes de años anteriores (fecha 01/01) que no tienen certificado del año.", "Hacer clic en el proyecto para ver sus órdenes. Registrar el certificado faltante, o anular en el ERP los saldos que ya no se ejecutarán."],
+    ["Comprometido mayor que el PIM", "i", "Lo contratado supera el presupuesto del proyecto (CUI).", "Evaluar una modificación presupuestaria."],
+    ["Certificado mayor que el PIM", "i", "Se certificó más que el presupuesto del proyecto (CUI).", "Revisar los certificados o el PIM del proyecto."],
+    ["Devengado mayor que lo comprometido", "i", "En el proyecto (CUI) se reconoció más que lo contratado.", "Hacer clic en el proyecto para ver qué órdenes tienen devengado y revisar sus comprobantes."],
+    ["No cuadra con el control", "i", "El comprometido o el devengado del ERP no coincide con el registrado en el Control de Inversiones.", "Actualizar primero el Control de Inversiones y luego el tablero. Si sigue, conciliar las órdenes del proyecto entre ambos."],
     ["Certificado sin comprometer hace más de 90 días", "i", "Hay crédito reservado que no se convirtió en orden.", "Confirmar si el proceso sigue o liberar el certificado."],
-    ["PIM sin certificar", "i", "El ítem tiene presupuesto pero ningún certificado.", "Confirmar con el área usuaria el inicio del proceso."]
+    ["PIM sin certificar", "i", "El proyecto (CUI) tiene presupuesto pero ningún certificado.", "Confirmar con el área usuaria el inicio del proceso."]
   ];
-  const nomNiv = { c: "Crítica", r: "Revisar", i: "Ítem" };
+  const nomNiv = { c: "Crítica", r: "Revisar", i: "Proyecto" };
   let fNiv = "todas", fTxt = "";
   function pintarAlertas() {
     const q = fTxt.trim().toLowerCase();
